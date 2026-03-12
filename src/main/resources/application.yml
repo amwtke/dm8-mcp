@@ -1,0 +1,30 @@
+spring:
+  main:
+    web-application-type: none
+    banner-mode: off
+
+logging:
+  level:
+    root: INFO
+    com.example.dmmcp: INFO
+
+app:
+  mcp:
+    server-name: dm-mcp-server
+    version: 1.0.0
+    logical-database-name: Dameng-DM8
+
+  database:
+    # 建议通过外部配置或环境变量覆盖这些值，不要提交真实凭据。
+    url: ${DM_URL:jdbc:dm://127.0.0.1:5236}
+    username: ${DM_USERNAME:dm_readonly}
+    password: ${DM_PASSWORD:change_me}
+    driver-class-name: ${DM_DRIVER_CLASS_NAME:dm.jdbc.driver.DmDriver}
+
+    # 默认 schema 必须出现在 allowed-schemas 中。
+    schema: ${DM_SCHEMA:APP_SCHEMA}
+    allowed-schemas:
+      - ${DM_ALLOWED_SCHEMA:APP_SCHEMA}
+
+    max-rows: 200
+    query-timeout-seconds: 15

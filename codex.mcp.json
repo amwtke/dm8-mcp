@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "dm8": {
+      "command": "java",
+      "args": [
+        "-jar",
+        "/absolute/path/to/dm-mcp-server-1.0.0.jar",
+        "--spring.config.location=/absolute/path/to/application.yml"
+      ]
+    }
+  }
+}

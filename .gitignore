@@ -1,0 +1,19 @@
+# Maven build output
+/target/
+
+# IDE settings
+/.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Local logs
+*.log
+
+# Local-only Dameng driver
+/DmJdbcDriver18.jar
+
+# Externalized local config overrides
+/application-local.yml
+/application-dev.yml
